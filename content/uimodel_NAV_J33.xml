@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J33" info="Jövedéki kiskereskedő bejelentése jövedéki termék mozgóbolt útján történő forgalmazásáról" mainDocumentId="NAV_J33" major="1" minor="30" mukodesiMod="NORMAL" name="NAV_J33" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Jövedéki kiskereskedő bejelentése jövedéki termék mozgóbolt útján történő forgalmazásáról" webName="NAV_J33" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J33" info="Jövedéki kiskereskedő bejelentése jövedéki termék mozgóbolt útján történő forgalmazásáról" mainDocumentId="NAV_J33" major="1" minor="31" mukodesiMod="NORMAL" name="NAV_J33" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Jövedéki kiskereskedő bejelentése jövedéki termék mozgóbolt útján történő forgalmazásáról" webName="NAV_J33" webOnell="false">
     <Form id="NAV_J33" name="NAV_J33" webDefaultLength="4" webInfo="Jövedéki kiskereskedő bejelentése jövedéki termék mozgóbolt útján történő forgalmazásáról" webName="NAV_J33">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -3840,7 +3840,6 @@
             <Value>Királyszentistván;8195</Value>
             <Value>Litér;8196</Value>
             <Value>Veszprém;8200</Value>
-            <Value>Nagyvázsony;8200</Value>
             <Value>Veszprém;8201</Value>
             <Value>Veszprém;8202</Value>
             <Value>Veszprém;8204</Value>
